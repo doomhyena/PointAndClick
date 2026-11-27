@@ -1,0 +1,9 @@
+res://Scenes/Main.tscn
+res://Scripts/Room1.cs
+res://Scripts/Room2.cs
+res://Scenes/Room1.tscn
+res://Scenes/Room2.tscn
+res://Scripts/Interactable.cs
+res://Scripts/GameManager.cs
+res://Scripts/InventoryUI.cs
+res://Scripts/Main.cs

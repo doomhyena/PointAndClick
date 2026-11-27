@@ -1,0 +1,59 @@
+[gd_scene load_steps=4 format=3 uid="uid://d2egmb58588kh"]
+
+[ext_resource type="PackedScene" uid="uid://dvekfurpf2b10" path="res://Scenes/Room1.tscn" id="1_2bur8"]
+[ext_resource type="Script" path="res://Scripts/Main.cs" id="1_main"]
+[ext_resource type="Script" path="res://Scripts/InventoryUI.cs" id="1_nwqsy"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="CurrentRoom" parent="." instance=ExtResource("1_2bur8")]
+
+[node name="InventoryUI" type="CanvasLayer" parent="CurrentRoom"]
+layer = 10
+script = ExtResource("1_nwqsy")
+
+[node name="Panel" type="Panel" parent="CurrentRoom/InventoryUI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 555.0
+grow_vertical = 0
+
+[node name="ItemContainer" type="HBoxContainer" parent="CurrentRoom/InventoryUI/Panel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 110.0
+offset_top = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="InvLabel" type="Label" parent="CurrentRoom/InventoryUI/Panel"]
+modulate = Color(1, 0.9, 0.2, 1)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 6.0
+offset_right = 110.0
+offset_bottom = 40.0
+text = "Inventory:"
+
+[node name="MessageLabel" type="Label" parent="CurrentRoom/InventoryUI"]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -400.0
+offset_top = -110.0
+offset_right = 400.0
+offset_bottom = -55.0
+grow_horizontal = 2
+grow_vertical = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="MessageTimer" type="Timer" parent="CurrentRoom/InventoryUI"]
+one_shot = true

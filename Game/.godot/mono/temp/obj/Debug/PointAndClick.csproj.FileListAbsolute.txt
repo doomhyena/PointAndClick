@@ -1,0 +1,17 @@
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\bin\Debug\PointAndClick.deps.json
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\bin\Debug\PointAndClick.runtimeconfig.json
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\bin\Debug\PointAndClick.dll
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\bin\Debug\PointAndClick.pdb
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\bin\Debug\GodotSharp.dll
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\PointAndClick.csproj.AssemblyReference.cache
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\PointAndClick.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\PointAndClick.AssemblyInfoInputs.cache
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\PointAndClick.AssemblyInfo.cs
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\PointAndClick.csproj.CoreCompileInputs.cache
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\PointAnd.0E180FC2.Up2Date
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\PointAndClick.dll
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\refint\PointAndClick.dll
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\PointAndClick.pdb
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\PointAndClick.genruntimeconfig.cache
+C:\Projects\GodotProjects\PointAndClick\.godot\mono\temp\obj\Debug\ref\PointAndClick.dll

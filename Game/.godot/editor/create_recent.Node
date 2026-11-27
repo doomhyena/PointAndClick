@@ -1,0 +1,7 @@
+Area2D
+Label
+CollisionShape2D
+Node2D
+Timer
+HBoxContainer
+CanvasLayer
